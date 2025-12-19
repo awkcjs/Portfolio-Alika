@@ -1,0 +1,103 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: #e0f2fe;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #0284c7;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0f172a;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+#home {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f0f9ff;
+}
+
+#home h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+#home p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+#home button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #38bdf8;
+  color: white;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#home button:hover {
+  background-color: #0284c7;
+}
+
+/* SECTION UMUM */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  color: #0284c7;
+}
+
+/* PROJECTS */
+#projects div {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* CONTACT */
+#contact p {
+  color: #475569;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #e0f2fe;
+  color: #475569;
+}
